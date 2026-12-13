@@ -94,7 +94,7 @@ Depending on what the plugin does, add one or more of:
 | Agents | `agents/<agent-name>.md` | Autonomous agents for specific tasks |
 | MCP servers | `.mcp.json` | External service integrations |
 
-Use the existing `plugins/core/` plugin as a reference for structure and file format.
+Use the [Ruste plugin](./plugins/ruste/README.md) as a reference for structure and file format.
 
 ### 4. Add a README
 

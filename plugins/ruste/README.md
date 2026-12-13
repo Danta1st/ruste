@@ -1,20 +1,20 @@
-# Ruste Core
+# Ruste
 
 Developer workflow skills and Context7 documentation lookup for GitHub Copilot CLI, OpenAI Codex CLI, and Claude Code CLI. This is Ruste's maintained workflow bundle.
 
 ## Installation
 
-Register Ruste using the [marketplace setup guide](../../README.md#getting-started), then install `core`:
+Register the Ruste marketplace using the [marketplace setup guide](../../README.md#getting-started), then install `ruste@ruste`:
 
 ```bash
 # GitHub Copilot CLI
-copilot plugin install core@ruste
+copilot plugin install ruste@ruste
 
 # OpenAI Codex CLI
-codex plugin add core@ruste
+codex plugin add ruste@ruste
 
 # Claude Code CLI
-claude plugin install core@ruste
+claude plugin install ruste@ruste
 ```
 
 ## Components
@@ -37,12 +37,12 @@ Supporting examples include a [standup](./skills/my-daily-summary/examples/stand
 
 ## Usage
 
-Use `/skill-name` in Copilot, `$skill-name` in Codex, or `/core:skill-name` in Claude Code:
+Use `/skill-name` in Copilot, `$skill-name` in Codex, or `/ruste:skill-name` in Claude Code:
 
 ```text
 /my-daily-summary Prepare my standup
 $technical-writing Review this README
-/core:domain-driven-design Review the order lifecycle
+/ruste:domain-driven-design Review the order lifecycle
 ```
 
 ## Prerequisites and configuration
@@ -66,8 +66,8 @@ Skills use the portable Agent Skills format. Skill selection and MCP loading fol
 
 ## Migration
 
+If you installed `core@ruste`, follow the [rename migration guide](../../README.md#migrating-renamed-plugins) to switch to `ruste@ruste`.
+
 The Azure DevOps MCP server and `my-sprint-summary` have been removed from the bundle. Context7 remains bundled.
 
-`provider-scaffold` and its supporting script, templates, and example have been removed. The `/onboarding` command and `onboarding-guide` agent have also been removed. These components are no longer available through `core`.
-
-Reinstall `core@ruste` after refreshing your marketplace so the installed copy reflects these changes. See [marketplace management](../../README.md#managing-plugins) for client-specific commands.
+`provider-scaffold` and its supporting script, templates, and example have been removed. The `/onboarding` command and `onboarding-guide` agent have also been removed.

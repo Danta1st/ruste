@@ -18,7 +18,7 @@ For a published copy, use `copilot plugin marketplace add Danta1st/ruste` instea
 
 ```bash
 copilot plugin marketplace browse ruste
-copilot plugin install core@ruste
+copilot plugin install ruste@ruste
 ```
 
 ### OpenAI Codex CLI
@@ -33,7 +33,7 @@ For a published copy, use `codex plugin marketplace add Danta1st/ruste` instead.
 
 ```bash
 codex plugin list --marketplace ruste --available --json
-codex plugin add core@ruste
+codex plugin add ruste@ruste
 ```
 
 ### Claude Code CLI
@@ -47,20 +47,20 @@ claude plugin marketplace add .
 For a published copy, use `claude plugin marketplace add Danta1st/ruste` instead.
 
 ```bash
-claude plugin install core@ruste
+claude plugin install ruste@ruste
 claude plugin list
 ```
 
 Start a new Claude Code session after installation. To browse available plugins, run `/plugin` in that session and open the Discover tab.
 
-The marketplace identifier is `ruste`. Replace `core` with another plugin from the catalog to install it.
+The marketplace identifier is `ruste`. To install Ruste Labs, use `ruste-labs@ruste`.
 
 ## Available plugins
 
 | Plugin | Purpose | Status |
 |---|---|---|
-| [`core`](./plugins/core/README.md) | Developer workflow skills and Context7 documentation lookup | Maintained workflow bundle |
-| [`experimental`](./plugins/experimental/README.md) | Fact checking, repository knowledge maintenance, and personal local backlogs | Candidate skills under evaluation |
+| [`ruste`](./plugins/ruste/README.md) | Developer workflow skills and Context7 documentation lookup | Maintained workflow bundle |
+| [`ruste-labs`](./plugins/ruste-labs/README.md) | Fact checking, repository knowledge maintenance, and personal local backlogs | Candidate skills under evaluation |
 
 ## Using skills
 
@@ -68,8 +68,8 @@ Skills use the portable [Agent Skills](https://agentskills.io/) format. Clients 
 
 | Task | GitHub Copilot CLI | OpenAI Codex CLI | Claude Code CLI |
 |---|---|---|---|
-| Prepare a standup | `/my-daily-summary Prepare my standup` | `$my-daily-summary Prepare my standup` | `/core:my-daily-summary Prepare my standup` |
-| Review documentation | `/technical-writing Review this README` | `$technical-writing Review this README` | `/core:technical-writing Review this README` |
+| Prepare a standup | `/my-daily-summary Prepare my standup` | `$my-daily-summary Prepare my standup` | `/ruste:my-daily-summary Prepare my standup` |
+| Review documentation | `/technical-writing Review this README` | `$technical-writing Review this README` | `/ruste:technical-writing Review this README` |
 
 See the [Copilot skills documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills), [Codex skills documentation](https://developers.openai.com/codex/skills), and [Claude Code skills documentation](https://code.claude.com/docs/en/skills#choose-where-skills-load) for client behavior.
 
@@ -80,8 +80,8 @@ See the [Copilot skills documentation](https://docs.github.com/en/copilot/how-to
 ```bash
 copilot plugin list
 copilot plugin marketplace update ruste
-copilot plugin update core
-copilot plugin uninstall core
+copilot plugin update ruste@ruste
+copilot plugin uninstall ruste@ruste
 copilot plugin marketplace remove ruste
 ```
 
@@ -92,8 +92,8 @@ Uninstall plugins from a marketplace before removing its registration.
 ```bash
 codex plugin list
 codex plugin marketplace upgrade ruste
-codex plugin add core@ruste
-codex plugin remove core@ruste
+codex plugin add ruste@ruste
+codex plugin remove ruste@ruste
 codex plugin marketplace remove ruste
 ```
 
@@ -104,8 +104,8 @@ For a Git-backed Codex marketplace, refresh its snapshot and reinstall the plugi
 ```bash
 claude plugin list
 claude plugin marketplace update ruste
-claude plugin update core@ruste
-claude plugin uninstall core@ruste
+claude plugin update ruste@ruste
+claude plugin uninstall ruste@ruste
 claude plugin marketplace remove ruste
 ```
 
@@ -115,7 +115,16 @@ Restart Claude Code after updating a plugin so the new copy loads.
 
 Existing registrations and installed plugin copies keep their previous marketplace identity. Register this checkout or `Danta1st/ruste`, then install the plugins you use with the `@ruste` suffix. Remove superseded plugin installations before unregistering the previous marketplace to avoid duplicate skills.
 
-The `core` plugin no longer includes `my-sprint-summary`, `provider-scaffold`, onboarding components, or the bundled Azure DevOps MCP server. See the [core migration notes](./plugins/core/README.md#migration).
+### Migrating renamed plugins
+
+| Previous install ID | New install ID | Claude Code skill prefix |
+|---|---|---|
+| `core@ruste` | `ruste@ruste` | `/ruste:` |
+| `experimental@ruste` | `ruste-labs@ruste` | `/ruste-labs:` |
+
+Use your client's uninstall or remove command above with the previous install ID. Refresh the `ruste` marketplace, then install the replacement using its new ID. Restart Claude Code and update any saved skill invocations to the new prefixes.
+
+See the [Ruste migration notes](./plugins/ruste/README.md#migration) for information on previously removed components.
 
 ## Repository layout
 
@@ -123,8 +132,8 @@ The `core` plugin no longer includes `my-sprint-summary`, `provider-scaffold`, o
 ruste/
 ├── .claude-plugin/marketplace.json
 ├── plugins/
-│   ├── core/
-│   └── experimental/
+│   ├── ruste/
+│   └── ruste-labs/
 ├── AGENTS.md
 ├── CLAUDE.md
 ├── CONTRIBUTING.md

@@ -1,20 +1,20 @@
-# Ruste Experimental
+# Ruste Labs
 
 An inbox for experimental skills. These skills may need additional real-world testing and review before promotion to a stable plugin.
 
 ## Installation
 
-Register Ruste using the [marketplace setup guide](../../README.md#getting-started), then install the plugin:
+Register the Ruste marketplace using the [marketplace setup guide](../../README.md#getting-started), then install `ruste-labs@ruste`:
 
 ```bash
 # GitHub Copilot CLI
-copilot plugin install experimental@ruste
+copilot plugin install ruste-labs@ruste
 
 # OpenAI Codex CLI
-codex plugin add experimental@ruste
+codex plugin add ruste-labs@ruste
 
 # Claude Code CLI
-claude plugin install experimental@ruste
+claude plugin install ruste-labs@ruste
 ```
 
 ## Skills
@@ -29,13 +29,13 @@ See the [plugin manifest](./.claude-plugin/plugin.json) for plugin metadata.
 
 ## Usage
 
-Invoke a skill explicitly with `/skill-name` in GitHub Copilot CLI, `$skill-name` in OpenAI Codex CLI, or `/experimental:skill-name` in Claude Code:
+Invoke a skill explicitly with `/skill-name` in GitHub Copilot CLI, `$skill-name` in OpenAI Codex CLI, or `/ruste-labs:skill-name` in Claude Code:
 
 ```text
 $fact-check Check these claims: ...
 $maintain-okf-wiki onboard analyze
-/experimental:fact-check Check these claims: ...
-/experimental:maintain-okf-wiki onboard analyze
+/ruste-labs:fact-check Check these claims: ...
+/ruste-labs:maintain-okf-wiki onboard analyze
 ```
 
 `fact-check` does not guarantee that a claim is true or complete. Its conclusions depend on available evidence and live research access. `maintain-okf-wiki` requires approval before changing repository knowledge.
@@ -49,7 +49,7 @@ From a Git checkout, capture an item in Copilot and open the same checkout in Co
 ```text
 /my-local-backlog Capture a story to document the offline setup steps.
 $my-local-backlog Find the offline setup story and summarize what would make it ready.
-/experimental:my-local-backlog Check whether the offline setup story meets its acceptance criteria.
+/ruste-labs:my-local-backlog Check whether the offline setup story meets its acceptance criteria.
 ```
 
 The skill reads and writes Markdown in `inbox/backlog/` and requires Git. First capture may need write access to Git's local exclude file. A lookup can run with read access. Existing backlogs keep their item IDs, local protocol, index notes, and linked plans. The files stay on disk in that checkout, so another client needs access to the same working tree.
@@ -62,4 +62,4 @@ Treat every skill as experimental until it is promoted to a stable plugin.
 
 ## Migration
 
-Install `experimental@ruste` after registering the Ruste marketplace. The skills listed above are the components available in this copy; no pending promotions to other plugins are assumed.
+If you installed `experimental@ruste`, follow the [rename migration guide](../../README.md#migrating-renamed-plugins) to switch to `ruste-labs@ruste`.
