@@ -59,7 +59,3 @@ The skill reads and writes Markdown in `inbox/backlog/` and requires Git. First 
 The plugin supports GitHub Copilot CLI, OpenAI Codex CLI, and Claude Code CLI. It has no plugin-level environment variables, authentication requirements, or external services. Individual skills may require file access or live research to complete a request.
 
 Treat every skill as experimental until it is promoted to a stable plugin.
-
-## Migration
-
-If you installed `experimental@ruste`, follow the [rename migration guide](../../README.md#migrating-renamed-plugins) to switch to `ruste-labs@ruste`.

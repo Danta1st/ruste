@@ -64,9 +64,7 @@ The package is resolved at launch rather than pinned in this repository. See the
 
 Skills use the portable Agent Skills format. Skill selection and MCP loading follow each client's capabilities; see [shared client guidance](../../README.md#using-skills). External activity summaries depend on service access and available evidence. Missing access must be reported as incomplete coverage.
 
-## Migration
-
-If you installed `core@ruste`, follow the [rename migration guide](../../README.md#migrating-renamed-plugins) to switch to `ruste@ruste`.
+## Previously removed components
 
 The Azure DevOps MCP server and `my-sprint-summary` have been removed from the bundle. Context7 remains bundled.
 

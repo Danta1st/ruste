@@ -111,21 +111,6 @@ claude plugin marketplace remove ruste
 
 Restart Claude Code after updating a plugin so the new copy loads.
 
-### Moving an existing installation to Ruste
-
-Existing registrations and installed plugin copies keep their previous marketplace identity. Register this checkout or `Danta1st/ruste`, then install the plugins you use with the `@ruste` suffix. Remove superseded plugin installations before unregistering the previous marketplace to avoid duplicate skills.
-
-### Migrating renamed plugins
-
-| Previous install ID | New install ID | Claude Code skill prefix |
-|---|---|---|
-| `core@ruste` | `ruste@ruste` | `/ruste:` |
-| `experimental@ruste` | `ruste-labs@ruste` | `/ruste-labs:` |
-
-Use your client's uninstall or remove command above with the previous install ID. Refresh the `ruste` marketplace, then install the replacement using its new ID. Restart Claude Code and update any saved skill invocations to the new prefixes.
-
-See the [Ruste migration notes](./plugins/ruste/README.md#migration) for information on previously removed components.
-
 ## Repository layout
 
 ```text
