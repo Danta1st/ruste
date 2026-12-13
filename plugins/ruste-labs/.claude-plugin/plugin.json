@@ -1,6 +1,6 @@
 {
-  "name": "experimental",
-  "version": "0.3.0",
+  "name": "ruste-labs",
+  "version": "1.0.0",
   "description": "Experimental inbox for candidate skills awaiting real-world testing and review.",
   "author": {
     "name": "Ruste"

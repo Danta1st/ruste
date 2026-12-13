@@ -5,20 +5,18 @@ description: ALWAYS use this skill when creating pull requests — never create 
 
 # Create Pull Request
 
-Create pull requests following Sentry's engineering practices.
-
 **Requires**: GitHub CLI (`gh`) authenticated and available.
 
 ## Prerequisites
 
-Before creating a PR, ensure all changes are committed. If there are uncommitted changes, run the `core:commit` skill first to commit them properly.
+Before creating a PR, ensure all changes are committed. If there are uncommitted changes, run the `ruste:commit` skill first to commit them properly.
 
 ```bash
 # Check for uncommitted changes
 git status --porcelain
 ```
 
-If the output shows any uncommitted changes (modified, added, or untracked files that should be included), invoke the `core:commit` skill before proceeding.
+If the output shows any uncommitted changes (modified, added, or untracked files that should be included), invoke the `ruste:commit` skill before proceeding.
 
 ## Process
 

@@ -1,6 +1,6 @@
 {
-  "name": "core",
-  "version": "1.0.1",
+  "name": "ruste",
+  "version": "2.0.0",
   "description": "Ruste developer workflow skills and Context7 MCP integration.",
   "author": {
     "name": "Ruste"
