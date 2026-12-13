@@ -5,8 +5,6 @@ description: ALWAYS use this skill when creating pull requests — never create 
 
 # Create Pull Request
 
-Create pull requests following Sentry's engineering practices.
-
 **Requires**: GitHub CLI (`gh`) authenticated and available.
 
 ## Prerequisites
