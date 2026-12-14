@@ -29,6 +29,7 @@ The [plugin manifest](./.claude-plugin/plugin.json) owns plugin metadata and ver
 | [`context7-mcp`](./skills/context7-mcp/SKILL.md) | Look up current library documentation |
 | [`technical-writing`](./skills/technical-writing/SKILL.md) | Write and review technical documentation |
 | [`domain-driven-design`](./skills/domain-driven-design/SKILL.md) | Model domains with consistent language, types, and diagrams |
+| [`writing-user-stories`](./skills/writing-user-stories/SKILL.md) | Draft or refine user stories with Gherkin acceptance scenarios |
 | [`writing-tests`](./skills/writing-tests/SKILL.md) | Express behavioral requirements as readable automated tests |
 
 The [MCP configuration](./.mcp.json) configures the bundled Context7 server.
@@ -42,6 +43,7 @@ Use `/skill-name` in Copilot, `$skill-name` in Codex, or `/ruste:skill-name` in 
 ```text
 /my-daily-summary Prepare my standup
 $technical-writing Review this README
+$writing-user-stories Draft a story for booking a place at a workshop
 /ruste:domain-driven-design Review the order lifecycle
 ```
 
@@ -51,6 +53,7 @@ $technical-writing Review this README
 |---|---|
 | Plugin installation | A supported client with plugin support; see [shared setup](../../README.md#getting-started) |
 | GitHub summaries and pull requests | [GitHub CLI](https://cli.github.com/) authenticated for the repositories you use |
+| Publishing user stories | An authenticated MCP server or CLI for GitHub Issues or Azure DevOps with write access. Azure CLI requires the Azure DevOps extension. Drafting needs no service access. |
 | Commits | Git and an existing repository; the skill checks repository and branch conventions |
 | Context7 | Node.js and `npx`, network access, and remaining Context7 service quota |
 
